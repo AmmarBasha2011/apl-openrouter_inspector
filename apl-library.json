@@ -1,20 +1,20 @@
 {
-  "name": "openrouter_inspector",
-  "package": "openrouter-inspector",
-  "version": "1.0.0",
-  "title": "مكتبة openrouter_inspector — مكتبة openrouter_inspector للغة APL للغة APL",
-  "description": "مكتبة openrouter_inspector للغة APL. كلمات عربية للغة APL تلف حزمة openrouter_inspector.",
-  "entry": "openrouter_inspector_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "openrouter-inspector"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "openrouter_inspector"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-openrouter_inspector"
+ "name": "openrouter_inspector",
+ "package": "openrouter-inspector",
+ "version": "1.0.0",
+ "title": "مكتبة openrouter_inspector للغة APL",
+ "description": "مكتبة openrouter_inspector للغة APL. كلمات عربية للغة APL تلف حزمة openrouter_inspector.",
+ "entry": "openrouter_inspector_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "openrouter-inspector"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "openrouter_inspector"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-openrouter_inspector"
 }
